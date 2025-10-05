@@ -1,0 +1,22 @@
+# 🚀 Internet SpeedTest – Tkinter + Python
+
+Um aplicativo simples e visual para testar a **velocidade da internet (download e upload)**, desenvolvido em **Python** com **Tkinter** e **Speedtest-cli**.
+
+![screenshot](./speed.png)
+
+---
+
+## 🧩 Tecnologias utilizadas
+- 🐍 **Python 3**
+- 🖼️ **Tkinter** (interface gráfica)
+- ⚡ **Speedtest-cli** (coleta de velocidade de rede)
+- 🧠 **Pillow (PIL)** (para manipular imagens)
+
+---
+
+## ⚙️ Como executar o projeto
+
+### 🔹 1. Clonar o repositório
+```bash
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+cd nome-do-repositorio
